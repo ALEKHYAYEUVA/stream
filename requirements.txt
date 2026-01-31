@@ -1,0 +1,5 @@
+langchain  #building a application through llm Composability
+langchain-core #
+langchain-community  #community contributed langchain integrity
+langchain-ollama
+streamlit
